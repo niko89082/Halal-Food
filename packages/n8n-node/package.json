@@ -1,0 +1,29 @@
+{
+  "name": "@warden/n8n-node",
+  "version": "0.1.0",
+  "description": "Monitor and control AI agents in n8n with Warden",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc && cp src/nodes/WardenMonitor/warden.svg dist/nodes/WardenMonitor/ && cp src/nodes/WardenComplete/warden.svg dist/nodes/WardenComplete/",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/WardenApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/WardenMonitor/WardenMonitor.node.js",
+      "dist/nodes/WardenComplete/WardenComplete.node.js"
+    ]
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "devDependencies": {
+    "n8n-workflow": "^1.0.0",
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}

@@ -1,0 +1,27 @@
+node_modules/
+.pnpm-store/
+dist/
+.next/
+.turbo/
+.env
+.env.local
+.env.*.local
+*.tsbuildinfo
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.DS_Store
+
+# Editor / IDE
+.claude/
+.idea/
+*.swp
+*.swo
+
+# Test / build artifacts
+coverage/
+*.log
+
+# Supabase local CLI cache
+supabase/.temp/

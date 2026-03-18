@@ -1,0 +1,13 @@
+-- Demo seed data (for development only)
+-- Note: Run this after creating a user through the auth system
+
+-- INSERT INTO organizations (id, name, slug, plan, agent_limit, api_key_hash)
+-- VALUES ('00000000-0000-0000-0000-000000000001', 'Demo Corp', 'demo-corp', 'growth', 50,
+--         'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855');
+--
+-- INSERT INTO teams (id, org_id, name) VALUES
+--   ('00000000-0000-0000-0000-000000000010', '00000000-0000-0000-0000-000000000001', 'Engineering'),
+--   ('00000000-0000-0000-0000-000000000011', '00000000-0000-0000-0000-000000000001', 'Finance'),
+--   ('00000000-0000-0000-0000-000000000012', '00000000-0000-0000-0000-000000000001', 'Support');
+--
+-- Seed agents, runs, and actions would be created after user signup via the SDK or API
